@@ -3,8 +3,8 @@
 
 
 
-
-== Transaction Steps
+== Inbound Processing and Receiving
+=== Transaction Steps
 [horizontal]
 Create Purchase Order:: btn:[ME21N]
 Create IB Delivery:: btn:[VL31N]
