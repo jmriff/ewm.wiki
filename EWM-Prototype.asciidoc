@@ -11,3 +11,8 @@ Create IB Delivery:: btn:[VL31N]
 Post Goods Receipt on IB Delivery:: btn:[/SCWM/GR] or btn:[/SCWM/PRDI]
 Create Warehouse Task for Warehouse Request:: btn:[/SCWM/TODLV_I] - Putaway for Inbound Delivery
 Confirm Warehouse Task:: btn:[/SCWM/TO_CONF]
+Check Queue:: /menu:SCWM/MON[Tools > Message queues > Execute].  Use if postings stuck between S/4HANA and EWM.
+
+To save the file, select menu:File[Save].
+
+Select menu:View[Zoom > Reset] to reset the zoom level to the default setting.
