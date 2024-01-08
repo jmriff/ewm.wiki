@@ -1,0 +1,12 @@
+= EWM Processes
+:experimental:
+
+
+
+
+== Transaction Steps
+[horizontal]
+Create Purchase Order:: btn:[ME21N]
+Create IB Delivery:: VL31N
+Post Goods Receipt on IB Delivery:  
+Create Warehouse Task for Warehouse Request:: Confir/SCWM/TODLV_I - Putaway for Inbound Delivery
