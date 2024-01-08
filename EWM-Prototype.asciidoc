@@ -13,3 +13,7 @@ Create Warehouse Task for Warehouse Request:: btn:[/SCWM/TODLV_I] - Putaway for 
 Confirm Warehouse Task:: btn:[/SCWM/TO_CONF]
 Check Queue:: /menu:SCWM/MON[Tools > Message queues > Execute].  Use if postings stuck between S/4HANA and EWM.
 
+=== Run 002
+[horizontal]
+Purchase Order:: 
+Inbound Delivery::
