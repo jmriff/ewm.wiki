@@ -13,6 +13,18 @@ Create Warehouse Task for Warehouse Request:: btn:[/SCWM/TODLV_I] - Putaway for 
 Confirm Warehouse Task:: btn:[/SCWM/TO_CONF]
 Check Queue:: /menu:SCWM/MON[Tools > Message queues > Execute].  Use if postings stuck between S/4HANA and EWM.
 
+=== Organizational Elements
+[horizontal]
+company code :: 1710
+purchase org:: 1710
+plant:: 1710
+purchasing group:: 001
+
+=== Master Data
+[horizontal, unordered]
+vendor:: 17300002
+material:: 6
+
 === Run 002
 [horizontal]
 Purchase Order:: 
