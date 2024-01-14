@@ -21,11 +21,11 @@ plant:: 1710
 purchasing group:: 001
 
 === Master Data
-[horizontal, ordered]
+[horizontal]
 vendor:: 17300002
 material:: 6
 
 === Run 002
 [horizontal]
-Purchase Order:: 
-Inbound Delivery::
+Purchase Order:: 4500000005 / 20
+Inbound Delivery:: 180000014
