@@ -30,4 +30,4 @@ material:: 6
 purchase order:: 4500000005 / 20
 inbound delivery:: 180000014
 inbound delivery order / warehouse request:: 301
-warehouse order & warehouse task:: 201
+warehouse order + warehouse task:: 201 + 201
