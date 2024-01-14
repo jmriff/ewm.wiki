@@ -27,5 +27,7 @@ material:: 6
 
 === Run 002
 [horizontal]
-Purchase Order:: 4500000005 / 20
-Inbound Delivery:: 180000014
+purchase order:: 4500000005 / 20
+inbound delivery:: 180000014
+inbound delivery order / warehouse request:: 301
+warehouse order & warehouse task:: 201
