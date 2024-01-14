@@ -21,7 +21,7 @@ plant:: 1710
 purchasing group:: 001
 
 === Master Data
-[horizontal, unordered]
+[horizontal, ordered]
 vendor:: 17300002
 material:: 6
 
