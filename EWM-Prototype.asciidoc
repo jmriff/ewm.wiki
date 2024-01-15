@@ -41,7 +41,7 @@ Create OB Delivery:: btn:[VL01N]
 
 
 
-[mermaid]
+[source,mermaid]
 ....
 sequenceDiagram
     participant Alice
