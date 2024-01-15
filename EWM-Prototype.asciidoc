@@ -40,7 +40,7 @@ Create Sales Order:: btn:[VA01]
 Create OB Delivery:: btn:[VL01N]
 
 company code :: 1710
-sales area:: 1710 / 10 / 10
+sales area:: 1710 / 10 / 00
 plant:: 1710
 
 
