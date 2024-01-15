@@ -41,5 +41,5 @@ Create OB Delivery:: btn:[VL01N]
 
 === Master Data
 [horizontal]
-customer:: 1000020
+customer:: 1000020    BP Role 000000 & FLCU01
 material:: 6
