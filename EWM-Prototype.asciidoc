@@ -43,11 +43,8 @@ Create OB Delivery:: btn:[VL01N]
 
 [source,mermaid]
 ....
-sequenceDiagram
-    participant Alice
-    participant Bob
-    Alice->>Bob: Hello Bob, how are you?
-    Bob-->>Alice: Great!
+flowchart LR
+    id1[(s/4HANA\nSales Order\nVA01)]
 ....
 
 
