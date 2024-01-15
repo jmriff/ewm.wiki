@@ -46,7 +46,7 @@ Create OB Delivery:: btn:[VL01N]
 flowchart LR
     id1(S/4HANA\n Sales Order\n VA01)
     id2("S/4HANA\n LE OB Delivery\n (Warehouse Request)\n VL01N")
-    id3[Embedded EWM\n OB Delivery Order\n /n/scwm/PRDI]
+    id3[Embedded EWM\n OB Delivery Order\n /SCWM/PRDI]
     id1 --> id2 --> id3
 ....
 
