@@ -44,7 +44,7 @@ Create OB Delivery:: btn:[VL01N]
 [source,mermaid]
 ....
 flowchart LR
-    id1(S/4HANA\nSales Order\nbtn:[VA01])
+    id1(S/4HANA\nSales Order\nbtn:\[VA01\])
 ....
 
 
