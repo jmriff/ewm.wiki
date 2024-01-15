@@ -43,6 +43,7 @@ Create OB Delivery:: btn:[VL01N]
 
 [source,mermaid]
 ....
+%%{init: {"flowchart": {"htmlLabels": false}} }%%
 flowchart LR
     id1("`S/4HANA\nSales Order\n _VA01_`")
 ....
