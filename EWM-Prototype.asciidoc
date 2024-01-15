@@ -31,3 +31,15 @@ purchase order:: 4500000005 / 20
 inbound delivery:: 180000014
 inbound delivery order / warehouse request:: 301
 warehouse order + warehouse task:: 201 + 201
+
+
+== Outbound Processing and Shipping
+=== Transaction Steps
+[horizontal]
+Create Sales Order:: btn:[VA01]
+Create OB Delivery:: btn:[VL01N]
+
+=== Master Data
+[horizontal]
+customer:: 1000020
+material:: 6
