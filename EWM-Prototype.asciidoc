@@ -22,7 +22,7 @@ purchasing group:: 001
 
 === Master Data
 [horizontal]
-vendor:: 17300002
+vendor:: 17300002   BP 000000 + FLVN01
 material:: 6
 
 === Run 002
