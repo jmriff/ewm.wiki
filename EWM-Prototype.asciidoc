@@ -47,6 +47,7 @@ flowchart LR
     id1(S/4HANA\n Sales Order\n VA01)
     id2(S/4HANA\n LE OB Delivery\n VL01N)
     id3[Embedded EWM\n OB Delivery Order\n /n/scwm/PRDI]
+    id1 --> id2 --> id3
 ....
 
 
