@@ -39,6 +39,19 @@ warehouse order + warehouse task:: 201 + 201
 Create Sales Order:: btn:[VA01]
 Create OB Delivery:: btn:[VL01N]
 
+
+
+[mermaid]
+....
+sequenceDiagram
+    participant Alice
+    participant Bob
+    Alice->>Bob: Hello Bob, how are you?
+    Bob-->>Alice: Great!
+....
+
+
+
 company code :: 1710
 sales area:: 1710 / 10 / 00
 plant:: 1710
