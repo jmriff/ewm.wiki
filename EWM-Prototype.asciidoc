@@ -53,5 +53,5 @@ material:: 6
 [horizontal]
 sales order:: 61
 outbound delivery:: 80000064
-outbound delivery order / warehouse request:: 
+outbound delivery order / warehouse request:: 302
 warehouse order + warehouse task:: 
