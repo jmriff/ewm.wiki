@@ -65,6 +65,6 @@ material:: 6
 === Run 001
 [horizontal]
 sales order:: 61
-outbound delivery:: 80000064
+outbound delivery:: 80000065
 outbound delivery order / warehouse request:: 302
 warehouse order + warehouse task:: 
